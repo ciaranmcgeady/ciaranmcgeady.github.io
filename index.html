@@ -1,0 +1,45 @@
+---
+description: "Dr Ciarán McGeady is a researcher in bioengineering at Imperial College London, working on neurorehabilitation, human augmentation and brain-computer interfaces."
+layout: default
+---
+<header class="masthead">
+  {% include nav.html %}
+  <div class="intro">
+    <img class="portrait" src="/images/ciaran.JPG" alt="Photo of {{ site.name }}">
+    <div class="intro-text">
+      <h1 class="masthead-title">{{ site.name }}</h1>
+      <p class="role">bioengineer</p>
+      <p>Researcher in the <a href="https://www.imperial.ac.uk/bioengineering/">Department of Bioengineering</a> at Imperial College London. My work focuses on neurorehabilitation, human augmentation and brain-computer interfaces. I develop non-invasive technologies that help people with neurological impairments recover movement, and that extend what the body can do, such as controlling extra robotic arms alongside natural movement.</p>
+    </div>
+  </div>
+  <p class="links">
+    <a href="mailto:c.mcgeady@imperial.ac.uk">Email</a>
+    <a href="https://scholar.google.dk/citations?user=Xbg1rPsAAAAJ&hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-9993-3649">ORCID</a>
+    <a href="https://www.linkedin.com/in/ciaran-mcgeady/">LinkedIn</a>
+  </p>
+</header>
+
+<div class="content home">
+  <h3>Research interests</h3>
+  <ul class="topics">
+    <li><strong>Neurorehabilitation.</strong> Combining brain-computer interfaces with non-invasive spinal cord stimulation to support recovery of arm and hand function after neurological injury, such as spinal cord injury and stroke.</li>
+    <li><strong>Human augmentation.</strong> Using brain-computer interfaces to control extra robotic limbs alongside natural movement.</li>
+    <li><strong>Brain-computer interfaces.</strong> Decoding movement intention from EEG, including during bimanual tasks.</li>
+    <li><strong>Biomedical signal processing.</strong> Studying how brain activity is transmitted to muscle, using EEG, high-density EMG and motor unit analysis.</li>
+  </ul>
+
+  <h3>Latest news</h3>
+  <ul class="topics">
+    <li><i>December 2025</i> Keynote lecture at the <a href="https://www.hybridneuro.feri.um.si/workshops/neural_bridges.html">Neural Bridges</a> workshop, University of Maribor, Slovenia.</li>
+    <li><i>September 2025</i> Guest on <a href="https://prvi.rtvslo.si/podkast/intelekta/49/175162832"><i>Intelekta</i></a>, Radio Slovenia, discussing human augmentation and neurotechnology.</li>
+    <li><i>July 2025</i> Convenor of the <a href="https://www.hybridneuro.feri.um.si/summerschools/summer_school_london.html">Summer School on Human Interfacing and Augmentation</a>, Imperial College London.</li>
+  </ul>
+  <p><a href="/about/#news">All news &rarr;</a></p>
+
+  <h3>Recent articles</h3>
+  <ul class="pub-list" markdown="0">
+    {% for p in site.data.publications.articles limit:3 %}{% include pub-entry.html p=p %}{% endfor %}
+  </ul>
+  <p><a href="/publications/">All publications &rarr;</a></p>
+</div>

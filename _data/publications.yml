@@ -1,0 +1,101 @@
+# Publications shown on /publications/. Newest first within each section.
+# Each entry: title, authors (list), venue, details (optional), year, and either doi or url.
+# The name "Ciarán McGeady" is shown in bold automatically.
+
+articles:
+  - title: "Concurrent control of natural and robotic limbs through a tactile-encoded brain-computer interface"
+    authors: ["Tianyu Jia", "Xingchen Yang", "Ciarán McGeady", "Yifeng Li", "J. F. Lin", "Kit San Ho", "Feiyu Pan", "Linhong Ji", "Chong Li", "Dario Farina"]
+    venue: "Nature Communications"
+    details: "17(1), 8229"
+    year: 2026
+    doi: "10.1038/s41467-026-75213-3"
+
+  - title: "Physiology-Inspired EEG Transformer for Predicting Movement Transitions in Bimanual Tasks"
+    authors: ["Tianyu Jia", "Haiyang Long", "Ciarán McGeady", "Xingchen Yang", "Francesca Colacrai", "Jiarong Wang", "Linhong Ji", "Chong Li", "Dario Farina"]
+    venue: "IEEE Journal of Biomedical and Health Informatics"
+    details: "30(5), 4108–4119"
+    year: 2025
+    doi: "10.1109/jbhi.2025.3622729"
+
+  - title: "Cortical Activation Patterns Determine Effectiveness of rTMS-Induced Motor Imagery Decoding Enhancement in Stroke Patients"
+    authors: ["Tianyu Jia", "Linhong Mo", "Ciarán McGeady", "Jingyao Sun", "Aixian Liu", "Linhong Ji", "Jianing Xi", "Chong Li"]
+    venue: "IEEE Transactions on Biomedical Engineering"
+    details: "72(3), 1200–1208"
+    year: 2024
+    doi: "10.1109/tbme.2024.3492977"
+
+  - title: "Enhancing Brain–Computer Interface Performance by Incorporating Brain-to-Brain Coupling"
+    authors: ["Tianyu Jia", "Jingyao Sun", "Ciarán McGeady", "Linhong Ji", "Chong Li"]
+    venue: "Cyborg and Bionic Systems"
+    details: "5, 0116"
+    year: 2024
+    doi: "10.34133/cbsystems.0116"
+
+  - title: "Brain-Computer Interface Priming for Cervical Transcutaneous Spinal Cord Stimulation Therapy: An Exploratory Case Study"
+    authors: ["Ciarán McGeady", "Aleksandra Vučković", "Niraj Singh Tharu", "Yong-Ping Zheng", "Monzurul Alam"]
+    venue: "Frontiers in Rehabilitation Sciences"
+    details: "3, 896766"
+    year: 2022
+    doi: "10.3389/fresc.2022.896766"
+
+  - title: "Effect of Cervical Transcutaneous Spinal Cord Stimulation on Sensorimotor Cortical Activity during Upper-Limb Movements in Healthy Individuals"
+    authors: ["Ciarán McGeady", "Monzurul Alam", "Yong-Ping Zheng", "Aleksandra Vučković"]
+    venue: "Journal of Clinical Medicine"
+    details: "11(4), 1043"
+    year: 2022
+    doi: "10.3390/jcm11041043"
+
+  - title: "EEG Monitoring Is Feasible and Reliable during Simultaneous Transcutaneous Electrical Spinal Cord Stimulation"
+    authors: ["Ciarán McGeady", "Aleksandra Vučković", "Yong-Ping Zheng", "Monzurul Alam"]
+    venue: "Sensors"
+    details: "21(19), 6593"
+    year: 2021
+    doi: "10.3390/s21196593"
+
+  - title: "EEG Correlates of Self-Managed Neurofeedback Treatment of Central Neuropathic Pain in Chronic Spinal Cord Injury"
+    authors: ["Aleksandra Vučković", "Manaf Al-Taleb", "Matthew Fraser", "Ciarán McGeady", "Mariel Purcell"]
+    venue: "Frontiers in Neuroscience"
+    details: "13, 762"
+    year: 2019
+    doi: "10.3389/fnins.2019.00762"
+
+conference:
+  - title: "Sensitivity Analysis of Motor Unit-Based EEG Filters for Robust Corticomuscular Coherence"
+    authors: ["Nina Murks", "Ciarán McGeady", "Dario Farina", "Aleš Holobar"]
+    venue: "Lecture Notes in Networks and Systems"
+    details: "Springer, pp. 204–212"
+    year: 2026
+    doi: "10.1007/978-3-032-30159-8_17"
+
+  - title: "Movement specific beta-band modulation during movement cancellation in EMG"
+    authors: ["Ciarán McGeady", "Dario Farina"]
+    venue: "International Society of Electrophysiology and Kinesiology (ISEK) Congress"
+    details: "abstract O.15.4, pp. 124–125"
+    year: 2024
+
+  - title: "A combined approach to CNS excitation for hand rehabilitation: A case study using spinal stimulation and BCI"
+    authors: ["Ciarán McGeady", "Aleksandra Vučković", "Monzurul Alam"]
+    venue: "Artificial Organs"
+    details: "conference abstract, E48"
+    year: 2022
+    url: "https://eprints.gla.ac.uk/253186"
+
+  - title: "A Hybrid MI-SSVEP based Brain Computer Interface for Potential Upper Limb Neurorehabilitation: A Pilot Study"
+    authors: ["Ciarán McGeady", "Aleksandra Vučković", "Sadasivan Puthusserypady"]
+    venue: "2019 7th International Winter Conference on Brain-Computer Interface (BCI)"
+    details: "IEEE, pp. 1–6"
+    year: 2019
+    doi: "10.1109/iww-bci.2019.8737333"
+
+preprints:
+  - title: "Lateralised Transmission of Beta Oscillations From Cortex to Muscle During Movement Cancellation Reflects Selective Motor Inhibition"
+    authors: ["Ciarán McGeady", "Jaime Ibáñez", "Maria Sarasquete", "Tianyu Jia", "Dario Farina"]
+    venue: "bioRxiv"
+    year: 2026
+    doi: "10.64898/2026.09.11.750861"
+
+  - title: "A 128-Channel Wireless Wearable Myolink (W2 Myolink): Functional Characteristics and Multidisciplinary Experiments"
+    authors: ["Maciej Zajaczkowski", "Simos Koutsoftidis", "Muhammad Sheeraz", "Deren Y. Barsakcioglu", "Tianyu Jia", "Ciarán McGeady", "Aritra Kundu", "Matteo Pizzi", "Fabio Tatti", "James A. Bashford", "Bhavesh Patel", "Dario Farina", "Emmanuel M. Drakakis"]
+    venue: "Research Square"
+    year: 2026
+    doi: "10.21203/rs.3.rs-9266175/v1"

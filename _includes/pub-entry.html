@@ -1,0 +1,5 @@
+  <li class="pub">
+    <span class="pub-title">{% if include.p.doi %}<a href="https://doi.org/{{ include.p.doi }}">{{ include.p.title }}</a>{% elsif include.p.url %}<a href="{{ include.p.url }}">{{ include.p.title }}</a>{% else %}{{ include.p.title }}{% endif %}</span>
+    <span class="pub-authors">{% for a in include.p.authors %}{% if a == "Ciarán McGeady" %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+    <span class="pub-venue"><em>{{ include.p.venue }}</em>{% if include.p.details %}, {{ include.p.details }}{% endif %}, {{ include.p.year }}</span>
+  </li>

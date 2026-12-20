@@ -1,0 +1,4 @@
+<nav class="masthead-nav">
+  {% for nav in site.nav %}{% assign active = false %}{% if nav.href == "/" and page.url == "/" %}{% assign active = true %}{% elsif nav.href != "/" and page.url contains nav.href %}{% assign active = true %}{% endif %}<a href="{{ nav.href }}"{% if active %} class="active"{% endif %}>{{ nav.name }}</a>{% unless forloop.last %}<span class="sep">/</span>{% endunless %}
+  {% endfor %}
+</nav>
