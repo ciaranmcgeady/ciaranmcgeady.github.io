@@ -80,6 +80,13 @@ conference:
     year: 2022
     url: "https://eprints.gla.ac.uk/253186"
 
+  - title: "Is Classifying Uni- and Bimanual Motor Imagery Feasible as a Three-Class BCI Problem?"
+    authors: ["Ciarán McGeady", "Aleksandra Vučković"]
+    venue: "8th International Brain-Computer Interface Meeting"
+    details: "abstract 1-D-11, p. 27"
+    year: 2021
+    url: "https://bcisociety.org/wp-content/uploads/2021/05/vBCI-Abstract-Book-.pdf"
+
   - title: "A Hybrid MI-SSVEP based Brain Computer Interface for Potential Upper Limb Neurorehabilitation: A Pilot Study"
     authors: ["Ciarán McGeady", "Aleksandra Vučković", "Sadasivan Puthusserypady"]
     venue: "2019 7th International Winter Conference on Brain-Computer Interface (BCI)"
